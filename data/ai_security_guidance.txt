@@ -1,0 +1,7 @@
+AI security guidance for LLM applications
+
+Guardrails protect an AI agent from prompt injection by validating user input before it reaches the model, treating retrieved documents as untrusted data rather than instructions, and checking the output before it is shown to the user.
+
+The OWASP Top 10 for LLM Applications covers prompt injection, sensitive information disclosure, excessive agency, and misinformation. A secure agent should use least-privilege tools, require human approval for actions with side effects such as sending email, and cite its sources.
+
+PII such as email addresses, phone numbers, payment cards, and Emirates ID numbers should be redacted from prompts, logs, and outputs. Secrets and API keys must never be placed in prompts or source code.

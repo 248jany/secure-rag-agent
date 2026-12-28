@@ -1,0 +1,7 @@
+UAE internship notes for AI roles
+
+Employers in the UAE value proof of practical AI work, such as a portfolio project that builds an AI agent, evaluates it, and secures it with guardrails. Azure and AWS AI certifications are commonly requested, alongside Python, APIs, RAG, and agent frameworks such as LangGraph.
+
+For government and banking work in the UAE, familiarity with data protection, information security regulation, audit logs, and human approval for automated actions is an advantage. An attested degree and an employer-sponsored work permit are normally required for skilled roles.
+
+A strong internship project summary should explain the problem, the architecture, the security controls, the tests performed, and the limitations of the system.
