@@ -1,0 +1,7 @@
+# No dependencies for the core project (Python 3.10+ standard library only).
+# Optional, for the production steps in README.md:
+# openai
+# langgraph
+# sentence-transformers
+# faiss-cpu
+# presidio-analyzer
